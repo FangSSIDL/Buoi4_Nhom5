@@ -1,0 +1,12 @@
+/*
+ * msp.c
+ *
+ *  Created on: Apr 2, 2026
+ *      Author: User
+ */
+
+
+void HAL_MspInit(void)
+{
+	HAL_NVIC_SetPriority(IRQn_Type IRQn, uint32_t PreemptPriority, uint32_t SubPriority)
+}
